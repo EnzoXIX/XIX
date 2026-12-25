@@ -1,4 +1,4 @@
-```javascript
+javascript
 /**
  * XIX ENGINE V2 — FICHIER UNIQUE
  * Node.js 20+
@@ -644,4 +644,3 @@ if (typeof process !== "undefined" && process.versions?.node) {
 }
 
 })();
-```
